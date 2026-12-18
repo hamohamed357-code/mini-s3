@@ -1,0 +1,16 @@
+# Compiled Java bytecode
+*.class
+out/
+
+# Runtime storage and database directory
+data/
+
+# Logs
+*.log
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
